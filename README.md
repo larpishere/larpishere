@@ -42,3 +42,4 @@ $\color{#eddae3}{\text{easily}}$ $\color{#eddae3}{\text{because}}$ $\color{#edda
 </p>
 
  
+<img width="607" height="131" alt="image" src="https://github.com/user-attachments/assets/46832a49-4b7d-4465-abaa-f584ac658612" />

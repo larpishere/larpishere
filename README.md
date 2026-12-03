@@ -29,7 +29,10 @@ $\color{#ada1a8}{\text{Ი ᰍ ݃ ݁ᣟ݂}}$ 𓏼 　 $\color{#d4bcd6}{\text{isf
 <summary><img align="center" src="https://file.garden/au2LK_I0UDXdVJJY/byi" width="250" alt="Kero's Info" /></summary>
 
 $\color{#eddae3}{\text{i}}$ $\color{#eddae3}{\text{can}}$ $\color{#eddae3}{\text{confuse/forget}}$ $\color{#eddae3}{\text{people}}$<br>
-$\color{#eddae3}{\text{easily}}$ $\color{#eddae3}{\text{because}}$ $\color{#eddae3}{\text{of}}$ $\color{#eddae3}{\text{DID}}$
+$\color{#eddae3}{\text{easily}}$ $\color{#eddae3}{\text{because}}$ $\color{#eddae3}{\text{of}}$ $\color{#eddae3}{\text{DID}}$<br>
+$\color{#d4bcd6}{\text{i}}$ $\color{#d4bcd6}{\text{cry}}$ $\color{#d4bcd6}{\text{pretty}}$ $\color{#d4bcd6}{\text{often}}$ ,<br>
+$\color{#d4bcd6}{\text{so}}$ $\color{#d4bcd6}{\text{if}}$ $\color{#d4bcd6}{\text{im}}$ $\color{#d4bcd6}{\text{not}}$ $\color{#d4bcd6}{\text{replying}}$ ,<br>
+$\color{#d4bcd6}{\text{thats}}$ $\color{#d4bcd6}{\text{one}}$ $\color{#d4bcd6}{\text{of}}$ $\color{#d4bcd6}{\text{the}}$ $\color{#d4bcd6}{\text{reasons}}$
 
 </details>
 </div>

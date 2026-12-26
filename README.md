@@ -1,4 +1,4 @@
-if you see me chatting and joking around welp i guess thats how im coping and distracting myself ahahaha bye
+
 
 <img src="https://komarev.com/ghpvc/?username=larpishere&color=lightgrey&flat&label=larpers&base=890"></img>
 <img align="left" src="https://file.garden/au2LK_I0UDXdVJJY/HEYO" width="320" alt="Kero's Info" />
